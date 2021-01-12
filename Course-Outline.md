@@ -28,7 +28,7 @@ By the end of this course, you should be able to:
 * 1 Iterative Prototype (12%)
 * 4 Playtests (20%)
 * Final game presentation (12%)
-Total: 100%
+
 More information on the [[Assignments]] page.
 
 ### Required Software
