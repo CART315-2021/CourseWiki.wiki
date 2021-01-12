@@ -33,7 +33,7 @@
 * _Assignment introduction: Prototypes and Design Journal_
 
 ### Session 5: 10th February
-* **Prototype 1 due**
+* **Prototype 1 due** (12%)
 * Unity Workshop
 
 ### Session 6: 17th February
@@ -41,8 +41,7 @@
 * In-class playtests
 
 ### Session 7: 24th February
-* **Prototype 1 design journal due** (12%)
-* **Prototype 2 due**
+* **Prototype 2 due** (12%)
 * Unity Workshop
 
 ### 3rd March
@@ -53,8 +52,7 @@
 * In-class playtests
 
 ### Session 9: 17th March
-* **Prototype 2 design journal due** (12%)
-* **Prototype 3 due**
+* **Prototype 3 due** (12%)
 * Unity Workshop
 
 ### Session 10: 24th March
@@ -63,8 +61,7 @@
 * _Assignment introduction: iterative prototyping_
 
 ### Session 11: 31st March
-* **Prototype 3 design journal due** (12%)
-* **Iterative prototype due**
+* **Iterative prototype due** (12%)
 * Unity Workshop
 
 ### Session 12: 7th April
@@ -73,5 +70,4 @@
 * _Assignment introduction: Project finalization_
 
 ### Session 13: 14th April
-* **Iterative prototype design journal due** (12%)
 * **Final project presentations** (12%)
