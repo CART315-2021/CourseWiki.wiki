@@ -1,7 +1,11 @@
 Time: Wednesday 8:30am – 12:30pm  
+
 Link to Zoom meeting: Provided on the course Moodle page
+
 Instructor: Joachim Despland-Lichtert  
+
 Email: joachimdespland@gmail.com  
+
 Wiki: https://github.com/CART315/CourseWiki/wiki/
 
 ### Description and basic structure
