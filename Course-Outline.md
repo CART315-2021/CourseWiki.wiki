@@ -17,6 +17,10 @@ By the end of this course, you should be able to:
 * Run effective playtests and incorporate playtesting feedback into your design process.
 * Plan development to mitigate risks and meet deadlines autonomously
 
+### Course website
+
+The website for CART 315 is this wiki! I will post most things here (including details on lecture schedules, assignments, etc.). I will be posting grades to you via the course Moodle.
+
 ### Required Software
 Make sure you have the following installed:
 * Unity version 2020.2.1f1 (https://unity3d.com/get-unity/download)
@@ -31,10 +35,6 @@ Additional resources can also be found on the [[Resources]] page.
 
 ### Accessibility & Inclusion
 Please do not hesitate to contact me to bring up any issue related to accessibility, or if you require any accommodations in order to participate - whether that is because of disability, the actions of other students, work or child-care responsibilities, trauma, or any other reason. 
-
-### Course website
-
-The website for CART 315 is this wiki! I will post most things here (including details on lecture schedules, assignments, etc.). I will be posting grades to you via the course Moodle.
 
 ### Evaluation Summary
 * 1 limited scope introduction project (5%, pass/fail)
