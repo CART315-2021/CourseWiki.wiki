@@ -21,7 +21,7 @@ By the end of this course, you should be able to:
 * 1 limited scope introduction project (5%, pass/fail)
 * 3 in-class exercises (15%)
 * 3 Individual prototypes (36%)
-* 1 Iterative Prototypes (12%)
+* 1 Iterative Prototype (12%)
 * 4 Playtests (20%)
 * Final game presentation (12%)
 Total: 100%
