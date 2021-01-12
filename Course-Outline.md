@@ -17,9 +17,15 @@ By the end of this course, you should be able to:
 * Run effective playtests and incorporate playtesting feedback into your design process.
 * Plan development to mitigate risks and meet deadlines autonomously
 
-### Course website
-
-The website for CART 315 is this wiki! I will post most things here (including details on lecture schedules, assignments, etc.). I will be posting grades to you via the course Moodle.
+### Evaluation Summary
+* 1 limited scope introduction project (5%, pass/fail)
+* 3 in-class exercises (15%)
+* 3 Individual prototypes (36%)
+* 1 Iterative Prototypes (12%)
+* 4 Playtests (20%)
+* Final game presentation (12%)
+Total: 100%
+More information on the [[Assignments]] page.
 
 ### Required Software
 Make sure you have the following installed:
@@ -32,16 +38,6 @@ I recommend you make use of these Unity resources and tutorials for your assignm
 * The Code Monkey Youtube channel (https://www.youtube.com/channel/UCFK6NCbuCIVzA6Yj1G_ZqCg)
 * Unity Learn (https://learn.unity.com/)
 Additional resources can also be found on the [[Resources]] page.
-
-### Evaluation Summary
-* 1 limited scope introduction project (5%, pass/fail)
-* 3 in-class exercises (15%)
-* 3 Individual prototypes (36%)
-* 1 Iterative Prototypes (12%)
-* 4 Playtests (20%)
-* Final game presentation (12%)
-Total: 100%
-More information on the [[Assignments]] page.
 
 ### Accessibility & Inclusion
 Please do not hesitate to contact me to bring up any issue related to accessibility, or if you require any accommodations in order to participate - whether that is because of disability, the actions of other students, work or child-care responsibilities, trauma, or any other reason. 
