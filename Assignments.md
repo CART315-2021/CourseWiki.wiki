@@ -56,7 +56,7 @@ Grading criteria:
  * The project is complete, polished, and bug-free. 
 
 
-### Additional notes:
+### Important requirements:
 * Your design journal is not allowed to include the word "fun": use another word to describe what you mean more precisely!
 * Your design journal should be uploaded your personal Github (as a wiki)
 * Your Prototypes should always be under 512MB in size
