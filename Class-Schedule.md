@@ -30,7 +30,7 @@
   * Probuilder & modeling
   * Shaders & lighting
   * Prefabs
-* _Assignment introduction: Prototypes and Game Journal_
+* _Assignment introduction: Prototypes and Design Journal_
 
 ### Session 5: 10th February
 * **Prototype 1 due**
@@ -41,7 +41,7 @@
 * In-class playtests
 
 ### Session 7: 24th February
-* **Prototype 1 Design Journal due** (12%)
+* **Prototype 1 design journal due** (12%)
 * **Prototype 2 due**
 * Unity Workshop
 
@@ -53,7 +53,7 @@
 * In-class playtests
 
 ### Session 9: 17th March
-* **Prototype 2 Design Journal due** (12%)
+* **Prototype 2 design journal due** (12%)
 * **Prototype 3 due**
 
 ### Session 10: 24th March
@@ -62,7 +62,7 @@
 * _Assignment introduction: iterative prototyping_
 
 ### Session 11: 31st March
-* **Prototype 3 Design Journal due** (12%)
+* **Prototype 3 design journal due** (12%)
 * **Iterative prototype due**
 
 ### Session 12: 7th April
@@ -71,5 +71,5 @@
 * _Assignment introduction: Project finalization_
 
 ### Session 13: 14th April
-* **Iterative Prototype Design Journal due** (12%)
+* **Iterative prototype design journal due** (12%)
 * **Final project presentations** (12%)
