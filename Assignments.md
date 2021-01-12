@@ -27,7 +27,7 @@ During playtest weeks, each student will be assigned prototypes from other stude
 Grading criteria: 
 * The prototypes were tested and feedback was posted
 
-### 12% - Iterative prototypes
+### 12% - Iterative prototype + design journal entries
 Students will choose their single most succesful prototype so far, to build upon it and create a finished game through iterative prototyping. Students will upload their prototype to github before the day it is due.
 
 For each prototype, on the day that the prototype is due the design journal must include:
@@ -44,7 +44,7 @@ Grading criteria
 * Relevance of the design question
 * Are the changes made to the project built to find an answer to the design questions?
 
-### 12% - final game presentation
+### 12% - final game presentation + design journal entries
 After the iterative prototype, students will create a final version of their game. The project must be published as a WebGL build or executable. A final class presentation of the completed game project, including final bug fixes, will be made.
 
 The design journal must include:
