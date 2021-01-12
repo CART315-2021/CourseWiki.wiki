@@ -22,7 +22,9 @@ Grading criteria:
 * How much was learned from the playtesting?
 
 ### 20% - Playtesting
-During playtest weeks throughout the semester, each student will be assigned prototypes from other students to playtest. After playing the prototype, the playtest questions must be answered and any feedback posted as an "Issue" on the Github project. One of the games among those assigned should be downloaded but not playtested until the of the in-class playtest, where it will be playtested on shared screen.
+During playtest weeks throughout the semester, each student will be assigned prototypes from other students to playtest. After playing the prototype, the playtest questions must be answered and any feedback posted as an "Issue" on the public Github project for the prototype. 
+
+One of the games among the ones assigned must be downloaded but not playtested until the in-class playtest, where it will be playtested on screenshare.
 
 Grading criteria: 
 * The prototypes were tested and feedback was posted
