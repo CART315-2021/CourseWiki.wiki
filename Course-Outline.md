@@ -33,9 +33,6 @@ I recommend you make use of these Unity resources and tutorials for your assignm
 * Unity Learn (https://learn.unity.com/)
 Additional resources can also be found on the [[Resources]] page.
 
-### Accessibility & Inclusion
-Please do not hesitate to contact me to bring up any issue related to accessibility, or if you require any accommodations in order to participate - whether that is because of disability, the actions of other students, work or child-care responsibilities, trauma, or any other reason. 
-
 ### Evaluation Summary
 * 1 limited scope introduction project (5%, pass/fail)
 * 3 in-class exercises (15%)
@@ -45,6 +42,9 @@ Please do not hesitate to contact me to bring up any issue related to accessibil
 * Final game presentation (12%)
 Total: 100%
 More information on the [[Assignments]] page.
+
+### Accessibility & Inclusion
+Please do not hesitate to contact me to bring up any issue related to accessibility, or if you require any accommodations in order to participate - whether that is because of disability, the actions of other students, work or child-care responsibilities, trauma, or any other reason. 
 
 ### Computation Lab
 
