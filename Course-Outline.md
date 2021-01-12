@@ -32,6 +32,10 @@ Make sure you have the following installed:
 * Unity version 2020.2.1f1 (https://unity3d.com/get-unity/download)
 * Github Desktop (https://desktop.github.com/) or a Git client you are familiar with
 
+### Course website
+
+The website for CART 315 is this wiki! I will post most things here (including details on lecture schedules, assignments, etc.). I will be posting grades to you via the course Moodle.
+
 ### Suggested Resources
 I recommend you make use of these Unity resources and tutorials for your assignments: 
 * The Brackeys Youtube channel (https://www.youtube.com/user/Brackeys)
