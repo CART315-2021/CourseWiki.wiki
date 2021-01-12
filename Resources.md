@@ -9,8 +9,9 @@
 * [Bfxr](https://www.bfxr.net/) for creating your own sounds.
 
 * Unity learning resources:
+  * The [Code Monkey Youtube channel](https://www.youtube.com/channel/UCFK6NCbuCIVzA6Yj1G_ZqCg)
+  * [Brackeys Youtube channel](https://www.youtube.com/user/Brackeys)
   * [Unity Learn](https://learn.unity.com/)
-  * [Brackeys Youtube Channel](https://www.youtube.com/user/Brackeys)
 
 * Example Unity Games
   * [BernBand](https://gamejolt.com/games/bernband/34864)
