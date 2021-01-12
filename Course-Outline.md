@@ -53,6 +53,7 @@ The Computation Lab (http://clab.concordia.ca/) is a service provided to student
 ### Department Syllabus
 
 The DCART Department Syllabus can be found here: https://github.com/CART315/CourseWiki/blob/main/Dept%20Syllabus%20_%20revised%2011%20Jan%202021.pdf
+
 It includes a list of student resources. 
 
 ### Academic Integrity
