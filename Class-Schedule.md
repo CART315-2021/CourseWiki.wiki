@@ -55,6 +55,7 @@
 ### Session 9: 17th March
 * **Prototype 2 design journal due** (12%)
 * **Prototype 3 due**
+* Unity Workshop
 
 ### Session 10: 24th March
 * **Prototype 3 playtest due** (5%)
@@ -64,6 +65,7 @@
 ### Session 11: 31st March
 * **Prototype 3 design journal due** (12%)
 * **Iterative prototype due**
+* Unity Workshop
 
 ### Session 12: 7th April
 * **Iterative prototype playtest due** (5%)
