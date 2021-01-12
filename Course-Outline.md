@@ -58,7 +58,3 @@ For more information about general class, attendance, and grading policy in DCAR
 ### Academic Integrity
 
 Game development frequently involves a lot of code reuse. Whenever you reuse or build on someone else’s code, **you are expected to appropriately credit and reference its authors**. The same is true of imagery, sounds, video, excerpts of literature, art works, and contributions from other students. Failure to do so may be regarded as plagiarism. Importantly, the university doesn’t care about intentions when it comes to plagiarism.
-
-### More information
-
-For more information about general class, attendance, and grading policy in DCART, please refer to the [DCART Syllabus](https://www.concordia.ca/content/dam/finearts/design/docs/DCART_Syllabus_2019%20Final.pdf)
