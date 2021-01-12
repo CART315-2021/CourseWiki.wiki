@@ -42,9 +42,9 @@ The website for CART 315 is this wiki! I will post most things here (including d
 
 ### Suggested Resources
 I recommend you make use of these Unity resources and tutorials for your assignments: 
-* The Brackeys Youtube channel (https://www.youtube.com/user/Brackeys)
-* The Code Monkey Youtube channel (https://www.youtube.com/channel/UCFK6NCbuCIVzA6Yj1G_ZqCg)
-* Unity Learn (https://learn.unity.com/)
+  * The [Code Monkey Youtube channel](https://www.youtube.com/channel/UCFK6NCbuCIVzA6Yj1G_ZqCg)
+  * [Brackeys Youtube channel](https://www.youtube.com/user/Brackeys)
+  * [Unity Learn](https://learn.unity.com/)
 Additional resources can also be found on the [[Resources]] page.
 
 ### Accessibility & Inclusion
