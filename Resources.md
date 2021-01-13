@@ -9,8 +9,8 @@
 * [Bfxr](https://www.bfxr.net/) for creating your own sounds.
 
 * Unity learning resources:
-  * The [Code Monkey Youtube channel](https://www.youtube.com/channel/UCFK6NCbuCIVzA6Yj1G_ZqCg)
   * [Brackeys Youtube channel](https://www.youtube.com/user/Brackeys)
+  * [Code Monkey Youtube channel](https://www.youtube.com/channel/UCFK6NCbuCIVzA6Yj1G_ZqCg)
   * [Unity Learn](https://learn.unity.com/)
   * [Unity Scripting Reference Documentation](https://docs.unity3d.com/2020.1/Documentation/ScriptReference/)
 
