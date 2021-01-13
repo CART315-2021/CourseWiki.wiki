@@ -12,6 +12,7 @@
   * The [Code Monkey Youtube channel](https://www.youtube.com/channel/UCFK6NCbuCIVzA6Yj1G_ZqCg)
   * [Brackeys Youtube channel](https://www.youtube.com/user/Brackeys)
   * [Unity Learn](https://learn.unity.com/)
+  * [Unity Scripting Reference Documentation](https://docs.unity3d.com/2020.1/Documentation/ScriptReference/)
 
 * Example Unity Games
   * [Depanneur Nocturne](https://store.steampowered.com/app/1285160/Depanneur_Nocturne/)
