@@ -30,6 +30,8 @@
 * _Unity basics 3:_ (5%)
   * Probuilder & modeling
   * Shaders & lighting
+  * Ray casting
+  * Terrain, animations (if time allows)
 * _Assignment introduction: Prototypes and Design Journal_
 
 ### Session 5: 10th February
