@@ -19,6 +19,7 @@
 ### Session 3: 27th January
 * Topic: Prototyping
 * _Unity basics 2:_ (5%)
+  * Prefabs
   * The game loop
   * Input management
   * Collision detection
@@ -29,7 +30,6 @@
 * _Unity basics 3:_ (5%)
   * Probuilder & modeling
   * Shaders & lighting
-  * Prefabs
 * _Assignment introduction: Prototypes and Design Journal_
 
 ### Session 5: 10th February
